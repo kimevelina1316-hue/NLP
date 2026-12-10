@@ -1,7 +1,0 @@
-{
-  "model": "Qwen/Qwen2.5-7B-Instruct",
-  "messages": [
-    {"role": "user", "content": "What is on the website https://example.com?"}
-  ]
-}
-
