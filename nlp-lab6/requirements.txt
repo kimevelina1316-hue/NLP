@@ -1,0 +1,4 @@
+langchain==0.3.27
+langchain-openai==0.3.28
+langchain-core>=0.3.72,<1.0.0
+requests
